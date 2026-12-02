@@ -183,3 +183,88 @@ body {
     width: 17px;
     height: 17px;
 }
+
+.section2 {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.s2-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.s2-head h2 {
+    font-size: 36px;
+    color: #111;
+}
+
+.s2-desc {
+    font-size: 14px;
+    color: #777;
+    margin-top: 10px;
+    max-width: 340px;
+    line-height: 22px;
+}
+
+.view {
+    background: #eaf7f0;
+    color: #27ae7a;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 24px;
+    font-size: 13px;
+}
+
+.s2-box {
+    display: flex;
+    gap: 24px;
+}
+
+.hotel {
+    flex: 1;
+    background: #f9fbfa;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.h-img {
+    width: 100%;
+    height: 250px;
+}
+
+.h-body {
+    gap: 20px;
+    padding: 18px 20px 22px;
+}
+
+.h-loc {
+    font-size: 11px;
+    color: #27ae7a;
+    margin-bottom: 6px;
+}
+
+.h-body h3 {
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 14px;
+}
+
+.h-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.h-info p {
+    font-size: 12px;
+    color: #555;
+}
+
+.h-info img {
+    width: 75px;
+    height: auto;
+}
