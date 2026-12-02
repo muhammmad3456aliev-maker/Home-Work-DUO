@@ -268,3 +268,66 @@ body {
     width: 75px;
     height: auto;
 }
+.section3 {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.s3-left {
+    width: 340px;
+}
+
+.s3-left h2 {
+    font-size: 36px;
+    color: #111;
+    margin-bottom: 18px;
+}
+
+.s3-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777;
+    margin-bottom: 28px;
+}
+
+.s3-btn {
+    background: #27ae7a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 13px;
+}
+
+.s3-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.f-card {
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+    padding: 28px 14px;
+    text-align: center;
+}
+
+.f-card img {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 14px;
+}
+
+.f-card p {
+    font-size: 13px;
+    color: #333;
+}
+
+.active {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+}
