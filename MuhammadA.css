@@ -55,21 +55,131 @@ body {
     border-radius: 50px;
     font-size: 14px;
 }
-@media (max-width: 500px) {
-    .hh {
-        padding: 15px 20px;
-    }
 
-    .hh-in {
-        justify-content: flex-end;
-    }
+.section1 {
+    max-width: 1200px;
+    margin: 40px auto;
+}
 
-    .left,
-    .mn {
-        display: none;
-    }
+.s1 {
+    width: 100%;
+    height: 580px;
+    display: flex;
+    position: relative;
+    background: #f4faf7;
+    border-radius: 25px;
+}
 
-    .right {
-        flex: none;
-    }
+.left1 {
+    width: 50%;
+    padding: 80px 55px;
+}
+
+.left1 h1 {
+    font-size: 60px;
+    line-height: 70px;
+    color: #080808;
+}
+
+.desc {
+    font-size: 16px;
+    line-height: 25px;
+    color: #777;
+    margin-top: 25px;
+    max-width: 430px;
+}
+
+.vid {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.play {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+}
+
+.play img {
+    width: 16px;
+}
+
+.vid p {
+    font-size: 15px;
+}
+
+.right1 {
+    width: 50%;
+    height: 580px;
+}
+
+.right1 img {
+    width: 100%;
+    height: 580px;
+    border-radius: 0 25px 25px 0;
+}
+
+.search {
+    width: 940px;
+    height: 90px;
+    position: absolute;
+    left: 130px;
+    bottom: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-radius: 50px;
+    padding-left: 20px;
+    box-shadow: 0 10px 25px #dce8e2;
+}
+
+.item {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    border-right: 1px solid #eee;
+}
+
+.item img {
+    width: 18px;
+    height: 18px;
+}
+
+.item h4 {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.item p {
+    font-size: 10px;
+    color: #888;
+    margin-top: 5px;
+    white-space: nowrap;
+}
+
+.sbtn {
+    width: 160px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #27ae7a;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 13px;
+}
+
+.sbtn img {
+    width: 17px;
+    height: 17px;
 }
