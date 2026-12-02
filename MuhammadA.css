@@ -378,3 +378,70 @@ body {
     padding: 14px;
     font-size: 13px;
 }
+.section5 {
+    max-width: 1200px;
+    margin: 70px auto;
+    display: flex;
+    background: #f8f9f9;
+}
+
+.s5-left {
+    width: 65%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.s5-box {
+    position: relative;
+    padding: 25px 20px;
+}
+
+.s5-q1 {
+    position: absolute;
+    top: -10px;
+    left: 0;
+    font-size: 65px;
+    color: #27ae7a;
+    font-weight: bold;
+}
+
+.s5-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+}
+
+.s5-q2 {
+    position: absolute;
+    bottom: -25px;
+    right: 0;
+    font-size: 65px;
+    color: #27ae7a;
+}
+
+.s5-author {
+    padding-left: 20px;
+}
+
+.s5-author h3 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.s5-author p {
+    font-size: 13px;
+    color: #777;
+}
+
+.s5-right {
+    width: 35%;
+}
+
+.s5-right img {
+    width: 100%;
+    height: 100%;
+}
